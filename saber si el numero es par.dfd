@@ -1,0 +1,36 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+86
+'bienvenido usuario acontinuacion determinaremos si el numero dijitado es par o impar'
+5
+1
+3
+num
+6
+1
+11
+validacion 
+9
+num mod 2
+7
+0
+1
+12
+validacion=0
+4
+1
+16
+num,'no es par '
+13
+4
+1
+16
+num,'es num par'
+13
+1
